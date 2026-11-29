@@ -23,19 +23,19 @@ An Excel-based attendance and salary management system for vendor-provided manpo
 ## 📸 System Screenshots
 
 ### Attendance Data Entry & Summary
-<img width="1281" height="865" alt="1" src="./screenshots/Fig2_Daily_attendance_entry_form_showing_P_.png" />
+<img width="1281" height="865" alt="1" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1LlpOkLVXcAixzO6TFvzBcShtFrbOR0yEpWaBQsuWX45PwqTVQU_sfqCO9sU3OcD0hH_XBc1fAPSuajZZ8QvnxZjkRfHzEXg6DTsH2jzX8tsC4g-OFuLVAvUZfhx_x-owXHAihxuyvyjPshrytono56QFG0sya_O5rqHxutEtaaRDU9oRR4GzzwzpKJY/s1600/Fig2_Daily_attendance_entry_form_showing_P_.png" />
 
 *Daily attendance entry form with automatic columns for each day, showing P, A, WO, HD, and partial shifts. Automatic calculations for Present, Absent, Weekly Offs, and Total Amount.*
 
 
 ### Master Configuration (Sheet Tool)
-<img width="1278" height="859" alt="2" src="./screenshots/Fig3_Master_Configuration_Sheet_showing_ven.png" />
+<img width="1278" height="859" alt="2" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieLVNNU0BnK34IopStmazBN1KPUBrAlsTM7Y1z-nXnwRR60iZuz36LHE5SSOTrQBUYiGAhqvImukRS4bJ70FC6Sl-HuBj69wE9LtrxMCCmGcVgXskIs1hBinjth3Lu4n9w_dxD_sdU2sxejFOEnu0TrSOVqbPgR75PwQa15qkDHn15er33x9Z_Vh-sDdI/s1600/Fig3_Master_Configuration_Sheet_showing_ven.png" />
 
 *Setup sheet with all designations, monthly salaries, vendor names, and office locations. All lookups reference this sheet automatically.*
 
 
 ### Detailed Attendance with Calculations
-<img width="1280" height="862" alt="3" src="./screenshots/Fig1_Full_month_detailed_attendance_view_wi.png" />
+<img width="1280" height="862" alt="3" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJpvIOcdyHGzVUwjNLcQCEPkUikzb8h0PT0TEG6dpjLrcqAMEaph2HAciYHn0Jo2kVeXI7dvup1f59V-Kb_xs4hvMbYi5NWtriQXpPeCXZbr90RnksHh_g8fYiCdZnI21zKf5alVSmdR6S4ElPbaWavPv_clPZgLb0LnkEEJoYpHN2mZWKyIA9Vv1UuHk/s1600/Fig1_Full_month_detailed_attendance_view_wi.png" />
 
 *Full month view with all daily attendances, working days calculation, OT tracking, and final salary amounts per employee.*
 
